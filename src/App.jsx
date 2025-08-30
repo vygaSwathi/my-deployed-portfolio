@@ -5,6 +5,8 @@ import Navigation from './components/Navigation'
 import Projects from './components/Projects'
 import Skills from './components/Skills'
 import Contact from './components/Contact'
+import Hobbies from './components/hobbies'
+import Interests from './components/interest'
 
 function App() {
   const [activeSection, setActiveSection] = useState('projects')
