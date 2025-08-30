@@ -17,6 +17,10 @@ function App() {
         return <Skills />
       case 'contact':
         return <Contact />
+      case 'hobbies':
+        return <Hobbies />
+      case 'interests':
+        return <Interests />
       default:
         return <Projects />
     }
